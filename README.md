@@ -1,5 +1,10 @@
 # hyprpier
 
+> **No longer maintained.** This is the final release and the repository is archived.
+> Forks are welcome.
+>
+> I now do this in [Strand](https://strand.jacobgrant.dev): [monitors.strand](https://github.com/jakeb-grant/dotfiles/blob/main/dot_config/strand/monitors.strand). It is a personal config to copy from, not a packaged replacement.
+
 Hyprland monitor profile manager with Thunderbolt dock detection.
 
 [![AUR](https://img.shields.io/aur/version/hyprpier-git?label=AUR&logo=archlinux)](https://aur.archlinux.org/packages/hyprpier-git)
